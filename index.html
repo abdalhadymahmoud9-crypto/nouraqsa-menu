@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>نور الاقصى السوري — منيو</title>
+<meta name="description" content="شاورما ومشويات سوري في إمبابة، أمام محطة مترو القومية العربية. فراخ شواية وسندوتشات.">
+<meta property="og:title" content="نور الاقصى السوري — منيو">
+<meta property="og:description" content="شاورما ومشويات سوري في إمبابة، أمام محطة مترو القومية العربية. فراخ شواية وسندوتشات.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@500;700;800&family=Almarai:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#F7F4EF;color:#221C16;font-family:'Almarai',system-ui,-apple-system,'Segoe UI',sans-serif;line-height:1.6}
+img{max-width:100%}
+a{color:inherit}
+.wrap{max-width:1060px;margin:0 auto;padding:0 16px}
+header.top{position:sticky;top:0;z-index:30;background:rgba(247,244,239,.94);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-bottom:1px solid #EAE2D7}
+.nav{display:flex;gap:8px;overflow-x:auto;padding:11px 0;scrollbar-width:none}
+.nav::-webkit-scrollbar{display:none}
+.nav a{flex:0 0 auto;border:1px solid #E7DFD4;background:#fff;border-radius:999px;padding:8px 15px;font-size:13.5px;color:#5C5148;text-decoration:none;white-space:nowrap;font-weight:700}
+.nav a:hover{border-color:#c9bcae}
+.hero{display:grid;grid-template-columns:1.05fr 1fr;gap:14px;margin-top:16px}
+.hero .photo{border-radius:26px;overflow:hidden;min-height:400px;background:#E5DED3;position:relative}
+.hero .photo img{width:100%;height:100%;object-fit:cover;display:block}
+.panel{border-radius:26px;padding:40px 34px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;position:relative;overflow:hidden;text-align:right}
+.logo{width:54px;height:54px;border-radius:50%;background:#fff;color:#1c1712;display:grid;place-items:center;margin-bottom:16px;font-family:'Baloo Bhaijaan 2',cursive;font-weight:800;font-size:20px}
+.script{font-family:Georgia,'Times New Roman',serif;font-style:italic;font-size:14px;letter-spacing:.06em;opacity:.7;margin-bottom:10px}
+h1{font-family:'Baloo Bhaijaan 2',cursive;font-weight:800;font-size:clamp(34px,4.6vw,54px);line-height:1.08;margin:0 0 12px;letter-spacing:-.01em;width:100%}
+.panel .desc{font-size:15.5px;line-height:1.75;opacity:.88;margin:0 0 16px;width:100%}
+.chip{display:inline-block;border:1px solid currentColor;border-radius:999px;padding:6px 13px;font-size:12.5px;opacity:.75;margin-bottom:16px;font-weight:700}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;background:#fff;color:#1B1612;border-radius:15px;padding:15px 20px;font-weight:800;text-decoration:none;font-size:15.5px;box-shadow:0 10px 26px rgba(0,0,0,.10);border:0;width:100%;max-width:300px}
+.btn svg{width:19px;height:19px;flex:0 0 auto}
+.block{border-radius:26px;padding:32px 28px;margin-top:14px}
+.bhead{margin-bottom:20px}
+.eyebrow{font-size:12.5px;font-weight:800;letter-spacing:.12em}
+.bhead h2{font-family:'Baloo Bhaijaan 2',cursive;font-weight:800;font-size:clamp(25px,3.2vw,38px);line-height:1.15;margin:3px 0 5px}
+.bhead .sub{font-size:13.5px;opacity:.75;margin:0}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.grid.solo{grid-template-columns:1fr}
+.grid.solo .imgwrap{aspect-ratio:16/9}
+.card .imgwrap{position:relative;border-radius:16px;overflow:hidden;aspect-ratio:4/3;background:rgba(0,0,0,.06)}
+.card img{width:100%;height:100%;object-fit:cover;display:block}
+.price{position:absolute;left:9px;bottom:9px;background:#fff;color:#1B1612;border-radius:999px;padding:5px 11px;font-weight:800;font-size:13.5px;display:inline-flex;align-items:center;gap:3px;box-shadow:0 4px 14px rgba(0,0,0,.16)}
+.price i{font-style:normal;font-size:10.5px;opacity:.5;font-weight:700}
+.price span{white-space:nowrap}
+.tag{position:absolute;right:9px;top:9px;background:rgba(18,14,10,.62);color:#fff;border-radius:999px;padding:3px 8px;font-size:10px;font-weight:700;letter-spacing:.02em}
+.card h3{margin:9px 0 2px;font-size:16px;font-weight:800;line-height:1.35}
+.card .cd{margin:0;font-size:12.5px;color:#7A6E62;line-height:1.55}
+.rows{margin-top:6px}
+.row{display:flex;align-items:baseline;gap:8px;padding:10px 0;border-bottom:1px dashed rgba(0,0,0,.10)}
+.row:last-child{border-bottom:0}
+.row .rn{font-weight:700;font-size:14.5px;flex:0 0 auto}
+.row .rd{font-size:12px;opacity:.62;flex:0 1 auto}
+.row .dots{flex:1 1 auto;border-bottom:1.5px dotted rgba(0,0,0,.22);transform:translateY(-4px);min-width:14px}
+.row .rp{font-weight:800;font-size:14.5px;white-space:nowrap;flex:0 0 auto;display:inline-flex;align-items:baseline;gap:2px}
+.row .rp small{font-weight:700;font-size:10.5px;opacity:.55;white-space:nowrap}
+.foot{margin:22px 0 34px;font-size:11.5px;color:#8A7E72;line-height:1.75}
+.foot p{margin:0 0 6px}
+.orderbar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:none;gap:9px;align-items:center;background:rgba(255,255,255,.97);border-top:1px solid #EAE2D7;padding:9px 12px calc(9px + env(safe-area-inset-bottom));box-shadow:0 -6px 20px rgba(0,0,0,.06)}
+.orderbar .ob{flex:1;display:inline-flex;align-items:center;justify-content:center;gap:8px;background:#1F8A4C;color:#fff;border-radius:13px;padding:13px 14px;font-weight:800;font-size:15px;text-decoration:none}
+.orderbar .ob svg{width:18px;height:18px}
+.orderbar .ol{display:none}
+@media (max-width:760px){
+  .hero{grid-template-columns:1fr;gap:10px}
+  .hero .photo{min-height:230px;max-height:260px}
+  .panel{padding:26px 22px}
+  .panel .desc{font-size:14.5px}
+  .block{padding:24px 18px;border-radius:22px}
+  .grid{gap:12px}
+  .card h3{font-size:14px}
+  .card .cd{font-size:11.5px}
+  .price{font-size:12px;padding:4px 9px}
+  .row .rd{display:none}
+  .orderbar{display:flex}
+  body{padding-bottom:78px}
+  .foot{margin-bottom:14px}
+}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap"><nav class="nav"><a href="#top" class="on">نور الاقصى السوري</a><a href="#s1">فراخ شواية</a><a href="#s2">الشاورما</a><a href="#s3">سندوتش المشويات</a><a href="#s4">المقبلات</a><a href="#s5">وجبات غربي</a></nav></div></header>
+<main class="wrap" id="top">
+  <section class="hero">
+    <div class="photo"><img src="img/chicken.jpg" alt="نور الاقصى السوري" width="1200" height="900"><span class="tag">صورة توضيحية</span></div>
+    <div class="panel" style="background:#1B2418;color:#F1F5EC">
+      <div class="logo">ن</div>
+      <div class="script">menu</div>
+      <h1>نور الاقصى السوري</h1>
+      <p class="desc">شاورما ومشويات سوري في إمبابة، أمام محطة مترو القومية العربية. فراخ شواية وسندوتشات.</p>
+      <span class="chip">إمبابة — أمام مترو القومية</span>
+      <a class="btn" href="tel:01145635455" rel="noopener"><span>اطلب على ٠١١٤٥٦٣٥٤٥٥</span></a>
+    </div>
+  </section>
+  <section class="block" id="s1" style="background:#2E2521;color:#F6EFE4">
+  <div class="bhead">
+    <div><div class="eyebrow" style="color:#E8B25C">٠١ · فراخ</div>
+    <h2>فراخ شواية</h2><p class="sub" style="color:#C9BBA8">فرخة كاملة ونص وربع على الشواية</p></div>
+  </div>
+  <div class="grid solo"><article class="card">
+      <div class="imgwrap"><img src="img/chicken.jpg" alt="فرخة شواية" width="800" height="600"><span class="tag">صورة توضيحية</span><span class="price"><span>260</span><i>ج</i></span></div>
+      <h3>فرخة شواية</h3><p class="cd"></p>
+    </article></div><div class="rows"><div class="row"><span class="rn">نصف فرخة شواية</span><span class="dots"></span><span class="rp">130<small> ج</small></span></div><div class="row"><span class="rn">ربع فرخة (ورك)</span><span class="dots"></span><span class="rp">70<small> ج</small></span></div><div class="row"><span class="rn">ربع فرخة (صدر)</span><span class="dots"></span><span class="rp">80<small> ج</small></span></div><div class="row"><span class="rn">وجبة وراك دبل</span><span class="dots"></span><span class="rp">120<small> ج</small></span></div></div>
+</section><section class="block" id="s2" style="background:#F7EAD3;color:#2B2118">
+  <div class="bhead">
+    <div><div class="eyebrow" style="color:#A8621F">٠٢ · شاورما</div>
+    <h2>الشاورما</h2><p class="sub" style="color:#7C6A50">عربي وسوري وكايزر وفرنساوي</p></div>
+  </div>
+  <div class="grid"><article class="card">
+      <div class="imgwrap"><img src="img/shawarma_plate.jpg" alt="شاورما عربي" width="800" height="600"><span class="tag">صورة توضيحية</span><span class="price"><span>85</span><i>ج</i></span></div>
+      <h3>شاورما عربي</h3><p class="cd"></p>
+    </article><article class="card">
+      <div class="imgwrap"><img src="img/shawarma_sandwich.jpg" alt="شاورما عربي دبل" width="800" height="600"><span class="tag">صورة توضيحية</span><span class="price"><span>125</span><i>ج</i></span></div>
+      <h3>شاورما عربي دبل</h3><p class="cd"></p>
+    </article></div><div class="rows"><div class="row"><span class="rn">شاورما عيش سوري فرخ</span><span class="dots"></span><span class="rp">50<small> ج</small></span></div><div class="row"><span class="rn">شاورما عيش فرنساوي فراخ</span><span class="dots"></span><span class="rp">55<small> ج</small></span></div><div class="row"><span class="rn">شاورما كايزر فراخ</span><span class="dots"></span><span class="rp">35<small> ج</small></span></div><div class="row"><span class="rn">شاورما عيش فرنساوي كبدة</span><span class="dots"></span><span class="rp">35<small> ج</small></span></div><div class="row"><span class="rn">وجبة شاورما فراخ</span><span class="dots"></span><span class="rp">100<small> ج</small></span></div><div class="row"><span class="rn">كيلو شاورما فراخ</span><span class="dots"></span><span class="rp">380<small> ج</small></span></div><div class="row"><span class="rn">نصف كيلو شاورما فراخ</span><span class="dots"></span><span class="rp">190<small> ج</small></span></div></div>
+</section><section class="block" id="s3" style="background:#F7E4DC;color:#2E1D16">
+  <div class="bhead">
+    <div><div class="eyebrow" style="color:#B4462C">٠٣ · مشويات</div>
+    <h2>سندوتش المشويات</h2><p class="sub" style="color:#8A6558">كبدة وكفتة وشيش على الفحم</p></div>
+  </div>
+  <div class="rows"><div class="row"><span class="rn">كبدة</span><span class="dots"></span><span class="rp">55<small> ج</small></span></div><div class="row"><span class="rn">كفتة بلدي</span><span class="dots"></span><span class="rp">65<small> ج</small></span></div><div class="row"><span class="rn">كفتة سوري</span><span class="dots"></span><span class="rp">65<small> ج</small></span></div><div class="row"><span class="rn">شيش طاووق</span><span class="dots"></span><span class="rp">55<small> ج</small></span></div><div class="row"><span class="rn">كفتة فراخ</span><span class="dots"></span><span class="rp">55<small> ج</small></span></div></div>
+</section><section class="block" id="s4" style="background:#E3EFEA;color:#152A24">
+  <div class="bhead">
+    <div><div class="eyebrow" style="color:#1E6B5E">٠٤ · مقبلات</div>
+    <h2>المقبلات</h2><p class="sub" style="color:#5E7A70">حمص ومتبل وسلطات</p></div>
+  </div>
+  <div class="rows"><div class="row"><span class="rn">فتوش</span><span class="dots"></span><span class="rp">35<small> ج</small></span></div><div class="row"><span class="rn">حمص طحينة</span><span class="dots"></span><span class="rp">25<small> ج</small></span></div><div class="row"><span class="rn">متبل</span><span class="dots"></span><span class="rp">25<small> ج</small></span></div><div class="row"><span class="rn">بابا غنوج</span><span class="dots"></span><span class="rp">25<small> ج</small></span></div><div class="row"><span class="rn">سلطة خضراء</span><span class="dots"></span><span class="rp">25<small> ج</small></span></div><div class="row"><span class="rn">تومية سبايسي</span><span class="dots"></span><span class="rp">25<small> ج</small></span></div><div class="row"><span class="rn">سلطة خيار بالزبادي</span><span class="dots"></span><span class="rp">20<small> ج</small></span></div><div class="row"><span class="rn">سلطة طحينة</span><span class="dots"></span><span class="rp">20<small> ج</small></span></div><div class="row"><span class="rn">طبق أرز بسمتي</span><span class="dots"></span><span class="rp">20<small> ج</small></span></div></div>
+</section><section class="block" id="s5" style="background:#ECE6F6;color:#221B31">
+  <div class="bhead">
+    <div><div class="eyebrow" style="color:#6B4EA8">٠٥ · غربي</div>
+    <h2>وجبات غربي</h2><p class="sub" style="color:#6B5F84">كرسبي وزنجر وبانية وبرجر</p></div>
+  </div>
+  <div class="rows"><div class="row"><span class="rn">كرسبي</span><span class="dots"></span><span class="rp">90<small> ج</small></span></div><div class="row"><span class="rn">زنجر</span><span class="dots"></span><span class="rp">90<small> ج</small></span></div><div class="row"><span class="rn">بانية</span><span class="dots"></span><span class="rp">90<small> ج</small></span></div><div class="row"><span class="rn">برجر L</span><span class="dots"></span><span class="rp">100<small> ج</small></span></div><div class="row"><span class="rn">تشكن برجر L</span><span class="dots"></span><span class="rp">90<small> ج</small></span></div><div class="row"><span class="rn">برجر M</span><span class="dots"></span><span class="rp">65<small> ج</small></span></div><div class="row"><span class="rn">مكسكانو</span><span class="dots"></span><span class="rp">60<small> ج</small></span></div><div class="row"><span class="rn">فاهيتا</span><span class="dots"></span><span class="rp">60<small> ج</small></span></div></div>
+</section>
+  <div class="foot"><p>&lt;p&gt;الأسعار منقولة من منيو نور الاقصى السوري المنشور على موقعه الرسمي في ديسمبر ٢٠٢٦. التوصيل +٢٠ جنيه، وفيه استلام من المتجر.&lt;/p&gt;</p><p>الصور توضيحية من Wikimedia Commons برخص حرة: Kafta shish kebab (CC0)، Arabic MixedGrill (CC BY-SA 4.0)، Mixed Grill Platter (CC BY-SA 4.0)، Charcoal Chicken (CC0)، Shawarma Sandwich (CC BY-SA 3.0)، Shawarma São Paulo (CC0)، Plated grilled fish (CC0)، Gran Canaria seafood grill (CC BY 3.0)، Grilled Shrimp Skewers (CC BY-SA 4.0)، Grilled shrimp and rice (CC0).</p></div>
+</main>
+<div class="orderbar"><a class="ob" href="tel:01145635455" rel="noopener"><span>اطلب دلوقتي</span></a><div class="ol">إمبابة — القاهرة</div></div>
+</body>
+</html>
